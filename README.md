@@ -4,39 +4,30 @@ Runs lab code and builds the formatted report from real results.
 
 [![Lab Report Studio front page](images/cover.webp)](https://harris-py.github.io/projects/lab-report-studio.html)
 
-**[See it on my website](https://harris-py.github.io/projects/lab-report-studio.html)**
-
 ![A physics report built by the app from demo readings](images/lab-hero.webp)
 
-*A physics report built by the app from demo readings*
+*A physics report built by the app from demo readings.*
 
-## Why I built it
+## How it works
 
-Lab reports take longer to format than to work through. Lab Report Studio runs the code, captures the output and plots, and builds a Word file and PDF in the university format.
+1. **Run.** Python runs in Jupyter, and other languages run in Docker.
+2. **Collect.** Output, numbers and plots come from the real run.
+3. **Check.** The report goes through a list of checks before export.
+4. **Export** a Word file and PDF in the university format.
 
-## What it does
-
-- Runs Python in Jupyter and other languages in Docker.
-- Takes every number from a real run and checks it before export.
-- Its companion extension, AMS Sync, downloads course material from the student portal.
-- Works on macOS and Windows.
-
-## Built with
-
-Python, FastAPI, Docker, Chrome Extension
-
-## More pictures
+**Built with** Python, FastAPI, Docker and a Chrome extension.
 
 ![The checks each report goes through before export](images/lab-review.webp)
 
-*The checks each report goes through before export*
+*The checks each report goes through before export.*
 
-![The built-in assembly lab with registers and flags](images/lab-asm.webp)
+## Limits
 
-*The built-in assembly lab with registers and flags*
+- Runs on macOS and Windows.
+- The student still reviews the report before submitting it.
 
 ## Source code
 
-The source is private.
+The source is private. This repository holds only the description and pictures, so there is nothing to install.
 
-This repository holds only the description and pictures. For questions, email m.haris2124@gmail.com.
+Questions: m.haris2124@gmail.com
