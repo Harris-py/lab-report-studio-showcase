@@ -2,7 +2,9 @@
 
 Runs lab code and builds the formatted report from real results.
 
-**[See it in motion on the project page](https://harris-py.github.io/projects/lab-report-studio.html)**
+[![Lab Report Studio front page](images/cover.webp)](https://harris-py.github.io/projects/lab-report-studio.html)
+
+**[See it on my website](https://harris-py.github.io/projects/lab-report-studio.html)**
 
 ![A physics report built by the app from demo readings](images/lab-hero.webp)
 
